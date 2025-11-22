@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Tshiamo Kutumela</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">T-Prime</div>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact center-section">
+      <div class="container contact-inner">
+
+        <h1 class="section-title">Contact Me</h1>
+
+        <p class="lead">
+          Feel free to reach out — whether it's a project idea, collaboration,
+          or an opportunity,let's connect.
+        </p>
+
+        <!-- ✔ FORM WITH EMAIL SENDING -->
+        <form action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST" class="contact-form">
+
+          <!-- Security -->
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_subject" value="New message from your portfolio website!">
+          <input type="hidden" name="_next" value="https://yourwebsite.com/thankyou.html">
+          <!-- change this link to your GitHub Pages link -->
+
+          <label>Your Name</label>
+          <input type="text" name="name" placeholder="Enter your name" required>
+
+          <label>Your Email</label>
+          <input type="email" name="email" placeholder="Enter your email" required>
+
+          <label>Your Message</label>
+          <textarea name="message" rows="5" placeholder="Type your message..." required></textarea>
+
+          <button type="submit" class="btn-send">Send Message</button>
+
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year2"></span> Tshiamo Kutumela</div>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
