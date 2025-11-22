@@ -35,8 +35,49 @@
           or an opportunity,let's connect.
         </p>
 
-        <!-- ✔ FORM WITH EMAIL SENDING -->
-        <form action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST" class="contact-form">
+        <!-- ✔ UNIVERSAL FORM TEMPLATE -->
+<form id="universalForm" method="POST" class="contact-form">
+  
+  <label for="name">Name</label>
+  <input type="text" name="name" id="name" required>
+
+  <label for="email">Email</label>
+  <input type="email" name="email" id="email" required>
+
+  <label for="message">Message</label>
+  <textarea name="message" id="message" required></textarea>
+
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+  const form = document.getElementById('universalForm');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const formData = new FormData(form);
+
+    // You can send to any email via FormSubmit or your own backend
+    const actionURL = "https://formsubmit.co/YOUR_EMAIL_HERE";
+
+    const response = await fetch(actionURL, {
+      method: "POST",
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    });
+
+    if (response.ok) {
+      alert("Thank you! Your submission has been received.");
+      form.reset();
+    } else {
+      alert("Oops! There was a problem submitting your form.");
+    }
+  });
+</script>
+
 
           <!-- Security -->
           <input type="hidden" name="_captcha" value="false">
@@ -71,5 +112,6 @@
 <script src="script.js"></script>
 </body>
 </html>
+
 
 
